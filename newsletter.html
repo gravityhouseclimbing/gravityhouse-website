@@ -574,9 +574,6 @@
       items.forEach((c, idx) => {
         const issueNum  = extractIssueNumber(c.name || '', c.subject || '');
         const issueDate = formatDate(c.sentDate || c.scheduledAt);
-        const openRate  = c.statistics?.globalStats?.uniqueOpens
-          ? Math.round((c.statistics.globalStats.uniqueOpens / c.statistics.globalStats.recipients) * 100) + '%'
-          : null;
 
         const card = document.createElement('div');
         card.className = 'issue-card';
@@ -585,7 +582,6 @@
           <div class="issue-number">${issueNum}</div>
           <div class="issue-subject">${c.subject || c.name || 'Untitled'}</div>
           <div class="issue-date">${issueDate}</div>
-          ${openRate ? `<div class="issue-stats"><span class="issue-stat"><strong>${openRate}</strong> open rate</span></div>` : ''}
         `;
         card.addEventListener('click', () => loadCampaign(c));
         issueListEl.appendChild(card);

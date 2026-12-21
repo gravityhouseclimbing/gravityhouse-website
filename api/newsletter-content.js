@@ -30,10 +30,11 @@ export default async function handler(req, res) {
     }
     return res.status(200).json({
       id: data.id, name: data.name, subject: data.subject,
-      sentDate: data.sentDate, statistics: data.statistics,
+      sentDate: data.sentDate,
       htmlContent: sanitise(data.htmlContent || '')
     });
   } catch (err) {
-    return res.status(500).json({ error: 'Internal error', detail: err.message });
+    console.error('newsletter-content error:', err);
+    return res.status(500).json({ error: 'Internal error' });
   }
 }

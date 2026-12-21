@@ -550,6 +550,11 @@
       min-height: 80px;
     }
 
+    form p.form-error-msg {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: #e05050;
+    }
     .bottom-form input.field-error,
     .bottom-form textarea.field-error {
       border-color: #e05050;
@@ -1068,6 +1073,30 @@
     const partnerSuccess = document.getElementById('partner-form-success');
     const MAKE_WEBHOOK = 'https://hook.eu1.make.com/83fa7k7v3n8g5xpe14ns20bkb324gvrc';
 
+    // Show or clear an inline error under a form (replaces alert pop-ups)
+    function showFormError(form, message) {
+      let el = form.querySelector('.form-error-msg');
+      if (!message) { if (el) el.remove(); return; }
+      if (!el) {
+        el = document.createElement('p');
+        el.className = 'form-error-msg';
+        el.setAttribute('role', 'alert');
+        form.appendChild(el);
+      }
+      el.textContent = message;
+    }
+
+    // Make webhook: treat a network error or non-2xx reply as a failure
+    async function postToMake(url, payload) {
+      const res = await fetch(url, {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error('Make webhook returned ' + res.status);
+    }
+
+
     // Clear field-error on user input
     partnerForm.querySelectorAll('[required]').forEach(field => {
       field.addEventListener('input', () => field.classList.remove('field-error'));
@@ -1092,6 +1121,7 @@
       const original = btn.textContent;
       btn.textContent = 'Sending…';
       btn.disabled = true;
+      showFormError(partnerForm, null);
 
       const formData = new FormData(partnerForm);
 
@@ -1118,12 +1148,8 @@
             method: 'POST',
             body: formData,
           }),
-          // 2. Make webhook — fire & forget
-          fetch(MAKE_WEBHOOK, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(makePayload),
-          }).catch(() => { }),
+          // 2. Make webhook — Brevo contact
+          postToMake(MAKE_WEBHOOK, makePayload),
         ]);
 
         const json = await w3fRes.json();
@@ -1139,7 +1165,7 @@
         console.error('Form error:', err.message);
         btn.textContent = original;
         btn.disabled = false;
-        alert(err.message || 'Something went wrong — please try again.');
+        showFormError(partnerForm, "Sorry, that didn't go through. Please try again in a moment.");
       }
     });
   </script>

@@ -3,6 +3,8 @@
  *
  * Proxies the Brevo emailCampaigns list endpoint.
  * Returns sent campaigns sorted newest-first.
+ * Only public fields are returned. Stats, recipient lists, sender details
+ * and other internal Brevo data are stripped before the response goes out.
  *
  * Required env var: BREVO_API_KEY
  * Set this in Vercel → Project Settings → Environment Variables.
@@ -37,10 +39,22 @@ export default async function handler(req, res) {
     }
 
     const data = await upstream.json();
+    const campaigns = (data.campaigns || [])
+      .filter(c => c.status === 'sent')
+      .map(c => ({
+        id:          c.id,
+        name:        c.name,
+        subject:     c.subject,
+        status:      c.status,
+        sentDate:    c.sentDate,
+        scheduledAt: c.scheduledAt,
+      }));
+
     res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=60');
-    return res.status(200).json(data);
+    return res.status(200).json({ campaigns });
 
   } catch (err) {
-    return res.status(500).json({ error: 'Internal server error', detail: err.message });
+    console.error('newsletters error:', err);
+    return res.status(500).json({ error: 'Internal server error' });
   }
 }

@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141412">
+  <title>Community Updates — Gravity House</title>
+  <meta name="description" content="Follow the journey — construction updates, community news and what's coming at Gravity House, Bega Valley's first climbing gym.">
+  <link rel="canonical" href="https://www.gravityhouse.com.au/newsletter">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.gravityhouse.com.au/newsletter">
+  <meta property="og:title" content="Community Updates — Gravity House">
+  <meta property="og:description" content="Follow the journey — construction updates, community news and what's coming at Gravity House.">
+  <meta property="og:locale" content="en_AU">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:            #141412;
+      --surface:       #1e1d1a;
+      --chalk:         #f2ede4;
+      --muted:         #9a9080;
+      --accent:        #d96b2a;
+      --border:        rgba(242, 237, 228, 0.08);
+      --border-accent: rgba(217, 107, 42, 0.3);
+      --font-display:  'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+      --font-body:     'Outfit', Arial, sans-serif;
+      --pad-x:         clamp(1.5rem, 4vw, 4rem);
+
+      --ink:      #181714;
+      --ink-soft: rgba(24,23,20,0.45);
+      --linen:    #E3DBCE;
+      --linen-lt: #EFE9DE;
+      --cream:    #FAFAF7;
+    }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--linen);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    input { font-family: inherit; }
+
+    /* ── NAV ── */
+    .nav {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      z-index: 200;
+      height: 72px;
+      background: rgba(20, 20, 18, 0.92);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1440px;
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .nav-icon { display: block; width: 80px; height: 23px; flex-shrink: 0; }
+    .nav-name {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 0.04em;
+      color: var(--chalk);
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 1.8vw, 2.5rem);
+      min-width: 0;
+    }
+    .nav-links li {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--chalk); }
+    .nav-links a.active::after {
+      content: '';
+      display: block;
+      height: 2px;
+      background: var(--accent);
+      margin-top: 2px;
+    }
+    .btn-subscribe {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 0.55rem 1.4rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-subscribe:hover { background: #c05a1f; }
+    .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 4px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--chalk);
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      margin-top: 72px;
+      background: var(--bg);
+      padding: 52px var(--pad-x) 44px;
+      border-bottom: 3px solid var(--accent);
+    }
+    .page-header-inner { max-width: 1100px; margin: 0 auto; }
+    .page-eyebrow { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+    .eyebrow-dot { width: 6px; height: 6px; background: var(--accent); border-radius: 50%; flex-shrink: 0; }
+    .eyebrow-text {
+      font-weight: 300;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(250,250,247,0.35);
+    }
+    .page-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(52px, 8vw, 88px);
+      line-height: 0.88;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--chalk);
+    }
+    .page-title .dim { color: rgba(250,250,247,0.18); }
+    .page-desc {
+      margin-top: 18px;
+      font-weight: 200;
+      font-size: 18px;
+      color: rgba(250,250,247,0.45);
+      max-width: 480px;
+      line-height: 1.7;
+    }
+
+    /* ── LAYOUT ── */
+    .page-body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 32px 80px;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* ── ISSUE LIST (desktop sidebar) ── */
+    .issue-list-panel { position: sticky; top: 88px; }
+    .panel-label {
+      font-weight: 500;
+      font-size: 9px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-bottom: 12px;
+    }
+    .issue-list { display: flex; flex-direction: column; gap: 6px; }
+    .issue-card {
+      background: var(--cream);
+      border: 1px solid var(--linen);
+      border-radius: 8px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+      position: relative;
+    }
+    .issue-card:hover { border-color: var(--accent); box-shadow: 0 3px 12px rgba(24,23,20,0.08); }
+    .issue-card.active {
+      border-color: var(--accent);
+      background: #FEF5F0;
+      box-shadow: 0 3px 16px rgba(217,107,42,0.12);
+    }
+    .issue-card.active::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: var(--accent);
+      border-radius: 8px 0 0 8px;
+    }
+    .issue-number { font-weight: 500; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+    .issue-subject {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 16px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 5px;
+    }
+    .issue-date { font-weight: 200; font-size: 10px; color: var(--ink-soft); }
+    .issue-stats { margin-top: 8px; display: flex; gap: 12px; }
+    .issue-stat { font-weight: 200; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+    .issue-stat strong { font-weight: 500; color: var(--ink); }
+
+    /* ── MOBILE DROPDOWN ── */
+    .issue-dropdown-wrap { display: none; margin-bottom: 20px; }
+    .issue-dropdown-label { font-weight: 500; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; display: block; }
+    .issue-select {
+      width: 100%;
+      padding: 12px 14px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--ink);
+      background: var(--cream);
+      border: 1px solid var(--linen);
+      border-radius: 8px;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239a9080' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      cursor: pointer;
+    }
+    .issue-select:focus { outline: none; border-color: var(--accent); }
+
+    /* ── SKELETON ── */
+    .skeleton {
+      background: linear-gradient(90deg, var(--linen-lt) 25%, var(--linen) 50%, var(--linen-lt) 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s infinite;
+      border-radius: 4px;
+    }
+    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    .skeleton-card { height: 86px; border-radius: 8px; }
+
+    /* ── VIEWER ── */
+    .viewer-panel { min-height: 600px; }
+    .viewer-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+    .viewer-meta { display: flex; align-items: center; gap: 8px; }
+    .viewer-tag {
+      display: inline-block;
+      font-weight: 500;
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: var(--ink);
+      color: var(--cream);
+      padding: 3px 9px;
+      border-radius: 3px;
+    }
+    .viewer-title { font-weight: 300; font-size: 12px; color: var(--ink-soft); }
+    .viewer-actions { display: flex; gap: 8px; }
+    .btn-ghost {
+      font-weight: 500;
+      font-size: 9px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      border: 1px solid var(--linen);
+      background: var(--cream);
+      border-radius: 4px;
+      padding: 6px 12px;
+      cursor: pointer;
+      transition: border-color 0.15s, color 0.15s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+    .viewer-frame-wrap {
+      background: var(--cream);
+      border: 1px solid var(--linen);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(24,23,20,0.08);
+    }
+    #newsletter-frame { width: 100%; min-height: 700px; border: none; display: block; background: var(--linen); }
+    .viewer-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: 480px;
+      background: var(--cream);
+      border: 1px solid var(--linen);
+      border-radius: 10px;
+    }
+    .placeholder-icon { font-size: 40px; margin-bottom: 16px; opacity: 0.25; }
+    .placeholder-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .placeholder-sub { font-weight: 200; font-size: 12px; color: var(--ink-soft); }
+    .loading-spinner {
+      width: 28px; height: 28px;
+      border: 2px solid var(--linen);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin-bottom: 16px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .error-banner {
+      background: #FEF2EE;
+      border: 1px solid #F5C4B2;
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-weight: 300;
+      font-size: 12px;
+      color: #8B3A1E;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    /* ── SUBSCRIBE MODAL ── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 20, 18, 0.75);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .modal-backdrop.open { opacity: 1; pointer-events: auto; }
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 36px;
+      width: 100%;
+      max-width: 420px;
+      position: relative;
+      transform: translateY(12px);
+      transition: transform 0.25s;
+    }
+    .modal-backdrop.open .modal-card { transform: translateY(0); }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      color: var(--muted);
+      font-size: 20px;
+      cursor: pointer;
+      padding: 4px 8px;
+      line-height: 1;
+      transition: color 0.15s;
+      background: none;
+      border: none;
+    }
+    .modal-close:hover { color: var(--chalk); }
+    .modal-eyebrow {
+      font-weight: 500;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .modal-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 34px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--chalk);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .modal-desc { font-weight: 300; font-size: 18px; color: var(--muted); margin-bottom: 24px; line-height: 1.6; }
+    .modal-form { display: flex; flex-direction: column; gap: 12px; }
+    .modal-input {
+      width: 100%;
+      padding: 13px 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--chalk);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 300;
+      transition: border-color 0.15s;
+    }
+    .modal-input::placeholder { color: var(--muted); }
+    .modal-input:focus { outline: none; border-color: var(--accent); }
+    .modal-input.field-error { border-color: #e05c2a; }
+    .modal-btn {
+      width: 100%;
+      padding: 13px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .modal-btn:hover:not(:disabled) { background: #c05a1f; }
+    .modal-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .modal-privacy { font-size: 11px; color: var(--muted); text-align: center; font-weight: 300; }
+    .modal-error-msg {
+      display: none;
+      background: rgba(224,92,42,0.1);
+      border: 1px solid rgba(224,92,42,0.3);
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 12px;
+      color: #e07050;
+      font-weight: 300;
+    }
+    .modal-success { display: none; text-align: center; padding: 20px 0; }
+    .modal-success-icon { font-size: 36px; margin-bottom: 12px; }
+    .modal-success-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 28px;
+      text-transform: uppercase;
+      color: var(--chalk);
+      margin-bottom: 8px;
+    }
+    .modal-success-sub { font-size: 13px; color: var(--muted); font-weight: 300; }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding-top: 4rem;
+    }
+    .footer .container {
+      max-width: 1440px;
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .footer-logo { display: block; width: 160px; height: auto; margin-bottom: 1rem; }
+    .footer-brand .nav-name { font-size: 1.4rem; display: block; margin-bottom: 0.6rem; }
+    .footer-brand p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; max-width: 26ch; }
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--chalk);
+      margin-bottom: 1.25rem;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-col a { font-size: 0.9rem; color: var(--muted); transition: color 0.15s; }
+    .footer-col a:hover { color: var(--chalk); }
+    .footer-bottom { padding: 1.5rem 0; display: flex; align-items: center; justify-content: space-between; }
+    .footer-bottom p { font-size: 0.8rem; color: var(--muted); opacity: 0.7; }
+    .footer-socials { display: flex; gap: 1.5rem; }
+    .footer-socials a { font-size: 0.8rem; color: var(--muted); opacity: 0.7; transition: opacity 0.15s, color 0.15s; }
+    .footer-socials a:hover { opacity: 1; color: var(--chalk); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 1200px) {
+      .nav-toggle { display: flex; }
+      .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+      .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+      .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        position: fixed;
+        top: 72px;
+        inset-inline: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 0 1.5rem;
+        align-items: stretch;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links li a { display: block; padding: 0.75rem var(--pad-x); font-size: 1rem; }
+      .nav-links a.active::after { display: none; }
+      .nav-subscribe-menu { display: none !important; }
+    }
+
+    @media (max-width: 768px) {
+      /* Nav */
+      .nav-brand .nav-name { display: none; }
+      .nav-actions .btn-subscribe {
+        display: inline-block;
+        padding: 0.4rem 0.85rem;
+        font-size: 0.75rem;
+        letter-spacing: 0.04em;
+      }
+      /* Page */
+      .page-header { padding: 36px 16px 32px; }
+      .page-body { grid-template-columns: 1fr; padding: 24px 16px 60px; }
+      .issue-list-panel { display: none; }
+      .issue-dropdown-wrap { display: block; }
+
+      /* Footer */
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Nav ── -->
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-brand" aria-label="Gravity House home">
+          <svg class="nav-icon" width="80" height="23" viewBox="0 0 112 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M70.7168 2.60056C71.9202 1.17695 74.5273 -0.489153 77.1641 0.134739C79.6454 0.704442 81.0545 2.14787 82.252 3.39548C84.5845 5.99361 86.1344 8.73268 87.6768 11.4658C90.6865 16.6632 93.2775 23.3395 96.7217 26.1933C98.6408 27.1894 101.124 27.4389 103.589 27.332C105.76 27.2582 107.532 26.8432 110.215 26.5517C110.512 26.5633 110.797 26.6854 111.007 26.8984C111.217 27.1115 111.336 27.3972 111.336 27.6943C111.336 27.9915 111.217 28.2771 111.007 28.4902C110.797 28.7033 110.512 28.8253 110.215 28.8369C108.555 29.1901 106.041 29.8646 103.812 30.0996C101.099 30.3979 98.1665 30.4116 95.3125 29.1953C88.9465 24.5146 87.3971 18.7531 83.8906 13.6953C81.0409 8.89409 75.9584 2.49736 74.6074 6.06247C70.9185 10.2846 68.1514 15.4659 63.7783 20.2236C59.4475 25.0703 53.0246 28.1525 46.8447 29.2773C42.6009 30.1043 38.4289 30.4986 34.2529 30.7695C25.3103 31.3166 16.4043 30.8516 7.61426 29.7695C5.39936 29.4985 3.16631 29.1692 1.0791 28.8369C0.793147 28.8035 0.518622 28.6786 0.316406 28.4677C0.11426 28.257 1.71543e-05 27.9804 0 27.6943C3.97234e-05 27.4082 0.114202 27.1316 0.316406 26.9209C0.51863 26.71 0.793121 26.5851 1.0791 26.5517C3.39596 26.3811 5.48905 26.2502 7.73047 26.1152C16.492 25.5714 25.2474 25.215 33.8691 24.6865C37.8857 24.428 41.8818 24.059 45.7002 23.3506C57.216 22.0513 62.5546 12.1657 70.7168 2.60056ZM43.1826 2.92575C44.0094 2.71242 44.9384 2.59375 45.8975 2.71872C48.4313 3.0456 49.9738 4.95584 51.0244 6.38181C52.1101 7.88779 52.998 9.35774 54.0488 10.7334C54.5706 11.4214 55.1248 12.0872 55.7256 12.7226C55.8238 12.8258 55.8909 12.9603 55.9043 13.1045C55.9175 13.2483 55.8772 13.3902 55.79 13.5009C55.7025 13.6119 55.5731 13.6845 55.4297 13.7051C55.2864 13.7256 55.1408 13.6916 55.0176 13.6201C54.215 13.149 53.4502 12.6009 52.7324 12.0019C49.8674 9.73237 47.753 5.91761 45.5049 5.74118C45.038 5.67936 44.5027 5.72929 43.9355 5.87302C35.1895 9.21686 26.7782 17.2862 15.6387 17.9697C14.1352 17.9119 12.6798 17.8498 11.1816 17.7842C10.7369 17.7644 10.2905 17.7441 9.8418 17.7236C9.62521 17.7134 9.39487 17.7027 9.17383 17.6924C9.06239 17.6872 8.95058 17.682 8.83887 17.6767C8.78751 17.6741 8.72474 17.6715 8.67188 17.6689C8.66748 17.6686 8.65552 17.6683 8.65234 17.6679H8.64844V16.5117H8.65234C8.65554 16.5114 8.66755 16.511 8.67188 16.5107C8.72476 16.5081 8.78751 16.5055 8.83887 16.5029C8.95059 16.4977 9.06238 16.4925 9.17383 16.4873C9.39488 16.4769 9.6252 16.4662 9.8418 16.456C10.2905 16.4356 10.7369 16.4152 11.1816 16.3955C12.6798 16.3299 14.1352 16.2687 15.6387 16.2109C25.4606 14.8829 32.8689 7.03298 43.1826 2.92575Z" fill="#F2EDE4"/>
+          </svg>
+          <span class="nav-name">GRAVITY HOUSE</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#activities">Activities</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/work-with-us">Work With Us</a></li>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/newsletter" class="active" aria-current="page">Newsletter</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li class="nav-subscribe-menu" style="display:none;">
+            <a href="#" onclick="openModal(); return false;">Join the Insiders List</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" class="btn-subscribe" onclick="openModal(); return false;">Join the Insiders List</a>
+          <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── Subscribe Modal ── -->
+  <div class="modal-backdrop" id="subscribe-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&#x2715;</button>
+      <div id="modal-form-wrap">
+        <p class="modal-eyebrow">Gravity House &middot; Community</p>
+        <h2 class="modal-title" id="modal-title">Stay in the Loop</h2>
+        <p class="modal-desc">Get updates on our opening, membership offers, and events — straight to your inbox.</p>
+        <form class="modal-form" id="modal-form" novalidate>
+          <input type="email" id="modal-email" class="modal-input" placeholder="your@email.com" required autocomplete="email">
+          <div class="modal-error-msg" id="modal-error-msg"></div>
+          <button type="submit" class="modal-btn" id="modal-submit-btn">Join the Insiders List</button>
+          <p class="modal-privacy">No spam. Unsubscribe any time.</p>
+        </form>
+      </div>
+      <div class="modal-success" id="modal-success">
+        <div class="modal-success-icon">&#10003;</div>
+        <div class="modal-success-title">You're in!</div>
+        <p class="modal-success-sub">We'll keep you posted on everything at Gravity House.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Page header ── -->
+  <div class="page-header">
+    <div class="page-header-inner">
+      <div class="page-eyebrow">
+        <div class="eyebrow-dot"></div>
+        <span class="eyebrow-text">Gravity House &middot; South Coast Climbing</span>
+      </div>
+      <div class="page-title">
+        Community<br>
+        <span class="dim">Updates.</span>
+      </div>
+      <p class="page-desc">
+        Building in public. Every update we send lands here too. The full journey, from slab pour to opening day.
+      </p>
+    </div>
+  </div>
+
+  <!-- ── Body ── -->
+  <main class="page-body">
+
+    <!-- Mobile dropdown -->
+    <div class="issue-dropdown-wrap">
+      <label class="issue-dropdown-label" for="issue-select">Select an issue</label>
+      <select class="issue-select" id="issue-select">
+        <option value="">Loading updates&hellip;</option>
+      </select>
+    </div>
+
+    <!-- Desktop sidebar -->
+    <aside class="issue-list-panel">
+      <p class="panel-label">All issues</p>
+      <div id="error-banner" class="error-banner"></div>
+      <div id="issue-list" class="issue-list">
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+      </div>
+    </aside>
+
+    <!-- Viewer -->
+    <section class="viewer-panel">
+
+      <div id="viewer-toolbar" class="viewer-toolbar" style="display:none;">
+        <div class="viewer-meta">
+          <span class="viewer-tag" id="viewer-tag">Issue</span>
+          <span class="viewer-title" id="viewer-date"></span>
+        </div>
+        <div class="viewer-actions">
+          <a id="btn-open-tab" href="#" target="_blank" class="btn-ghost">
+            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 1H11V5M11 1L5.5 6.5M1 3H4M1 3V11H9V7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Open tab
+          </a>
+        </div>
+      </div>
+
+      <div id="viewer-empty" class="viewer-placeholder">
+        <div class="placeholder-icon">&#9993;</div>
+        <div class="placeholder-title">Select an issue</div>
+        <p class="placeholder-sub">Choose a community update from the list to read it here.</p>
+      </div>
+
+      <div id="viewer-loading" class="viewer-placeholder" style="display:none;">
+        <div class="loading-spinner"></div>
+        <div class="placeholder-title">Loading</div>
+        <p class="placeholder-sub">Fetching this issue&hellip;</p>
+      </div>
+
+      <div id="viewer-frame-wrap" class="viewer-frame-wrap" style="display:none;">
+        <iframe id="newsletter-frame" title="Newsletter content" sandbox="allow-same-origin allow-popups"></iframe>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img class="footer-logo" src="/logo-round.svg" alt="Gravity House" width="160" height="178" loading="lazy">
+          <p>Bega Valley's first indoor climbing &amp; bouldering gym. Coming to Kalaru, NSW in Mar 2027.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Explore links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/#activities">Bouldering</a></li>
+            <li><a href="/#activities">Fitness &amp; Training</a></li>
+            <li><a href="/#activities">Activities</a></li>
+            <li><a href="/#activities">Kids Zone</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="About links">
+          <h4>About</h4>
+          <ul>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/#community">Our Story</a></li>
+            <li><a href="/#signup">Community</a></li>
+            <li><a href="/partners">Partners</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Connect links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://instagram.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="/newsletter">Newsletter</a></li>
+            <li><a href="/#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gravity House Pty Ltd. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://instagram.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://facebook.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const API_BASE        = '/api';
+    const MAKE_WEBHOOK    = 'https://hook.eu1.make.com/83fa7k7v3n8g5xpe14ns20bkb324gvrc';
+    const W3F_ACCESS_KEY  = '28d59107-4a8e-4eb1-a3f4-ab8ef6d69bbb';
+
+    // ─── DOM refs ───────────────────────────────────────────────
+    const issueListEl      = document.getElementById('issue-list');
+    const issueSelectEl    = document.getElementById('issue-select');
+    const errorBannerEl    = document.getElementById('error-banner');
+    const viewerEmpty      = document.getElementById('viewer-empty');
+    const viewerLoading    = document.getElementById('viewer-loading');
+    const viewerFrameWrap  = document.getElementById('viewer-frame-wrap');
+    const viewerToolbar    = document.getElementById('viewer-toolbar');
+    const viewerTagEl      = document.getElementById('viewer-tag');
+    const viewerDateEl     = document.getElementById('viewer-date');
+    const frame            = document.getElementById('newsletter-frame');
+    const btnOpenTab       = document.getElementById('btn-open-tab');
+
+    let campaigns = [];
+    let activeId  = null;
+
+    // ─── Modal ──────────────────────────────────────────────────
+    const modal       = document.getElementById('subscribe-modal');
+    const modalForm   = document.getElementById('modal-form');
+    const modalEmail  = document.getElementById('modal-email');
+    const modalSubmit = document.getElementById('modal-submit-btn');
+    const modalError  = document.getElementById('modal-error-msg');
+    const modalSuccess= document.getElementById('modal-success');
+    const modalWrap   = document.getElementById('modal-form-wrap');
+
+    function openModal() {
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => modalEmail.focus(), 100);
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    modalEmail.addEventListener('input', () => {
+      modalEmail.classList.remove('field-error');
+      modalError.style.display = 'none';
+    });
+
+    modalForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const email = modalEmail.value.trim();
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        modalEmail.classList.add('field-error');
+        modalError.textContent = 'Please enter a valid email address.';
+        modalError.style.display = 'block';
+        modalEmail.focus();
+        return;
+      }
+
+      const orig = modalSubmit.textContent;
+      modalSubmit.textContent = 'Joining…';
+      modalSubmit.disabled = true;
+      modalError.style.display = 'none';
+
+      const formData = new FormData();
+      formData.set('access_key', W3F_ACCESS_KEY);
+      formData.set('subject',    'New newsletter subscriber — Gravity House');
+      formData.set('from_name',  'Gravity House Website');
+      formData.set('name',       'Newsletter Subscriber');
+      formData.set('email',      email);
+
+      try {
+        const [w3fRes] = await Promise.all([
+          fetch('https://api.web3forms.com/submit', { method: 'POST', body: formData }),
+          fetch(MAKE_WEBHOOK, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, source: 'Newsletter Page', timestamp: new Date().toISOString() }),
+          }).catch(() => {}),
+        ]);
+        const json = await w3fRes.json();
+        if (json.success) {
+          modalWrap.style.display = 'none';
+          modalSuccess.style.display = 'block';
+        } else {
+          throw new Error(json.message || 'Subscription failed');
+        }
+      } catch (err) {
+        modalSubmit.textContent = orig;
+        modalSubmit.disabled = false;
+        modalError.textContent = err.message || 'Something went wrong. Please try again.';
+        modalError.style.display = 'block';
+      }
+    });
+
+    // ─── Nav hamburger ──────────────────────────────────────────
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks  = document.getElementById('nav-links');
+    navToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open);
+    });
+
+    // ─── Helpers ────────────────────────────────────────────────
+    function formatDate(iso) {
+      if (!iso) return '';
+      return new Date(iso).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+    }
+    function extractIssueNumber(name, subject) {
+      const match = (name + ' ' + subject).match(/#\s*(\d+)/i);
+      return match ? 'Issue #' + match[1] : 'Issue';
+    }
+    function sanitiseHtml(html) {
+      return html
+        .replace(/\{\{\s*contact\.FIRSTNAME\s*\|?\s*default\(['"](.+?)['"]\)\s*\}\}/gi, '$1')
+        .replace(/\{\{\s*contact\.\w+\s*\}\}/gi, '')
+        .replace(/\{unsubscribe\}/gi, '#')
+        .replace(/\{mirror\}/gi, window.location.href);
+    }
+
+    // ─── Render issue list (desktop cards + mobile select) ──────
+    function renderIssueList(items) {
+      issueListEl.innerHTML = '';
+      issueSelectEl.innerHTML = '';
+
+      if (!items.length) {
+        issueListEl.innerHTML = '<p style="font-size:12px;color:var(--ink-soft);">No sent campaigns found.</p>';
+        issueSelectEl.innerHTML = '<option>No updates yet</option>';
+        return;
+      }
+
+      items.forEach((c, idx) => {
+        const issueNum  = extractIssueNumber(c.name || '', c.subject || '');
+        const issueDate = formatDate(c.sentDate || c.scheduledAt);
+        const openRate  = c.statistics?.globalStats?.uniqueOpens
+          ? Math.round((c.statistics.globalStats.uniqueOpens / c.statistics.globalStats.recipients) * 100) + '%'
+          : null;
+
+        // Desktop card
+        const card = document.createElement('div');
+        card.className = 'issue-card';
+        card.dataset.id = c.id;
+        card.innerHTML = `
+          <div class="issue-number">${issueNum}</div>
+          <div class="issue-subject">${c.subject || c.name || 'Untitled'}</div>
+          <div class="issue-date">${issueDate}</div>
+          ${openRate ? `<div class="issue-stats"><span class="issue-stat"><strong>${openRate}</strong> open rate</span></div>` : ''}
+        `;
+        card.addEventListener('click', () => loadCampaign(c));
+        issueListEl.appendChild(card);
+
+        // Mobile option
+        const opt = document.createElement('option');
+        opt.value = idx;
+        opt.textContent = issueNum + (issueDate ? ' — ' + issueDate : '');
+        issueSelectEl.appendChild(opt);
+
+        if (idx === 0) loadCampaign(c);
+      });
+    }
+
+    issueSelectEl.addEventListener('change', () => {
+      const idx = parseInt(issueSelectEl.value, 10);
+      if (!isNaN(idx) && campaigns[idx]) loadCampaign(campaigns[idx]);
+    });
+
+    // ─── Load campaign into viewer ───────────────────────────────
+    async function loadCampaign(campaign) {
+      if (activeId === campaign.id) return;
+      activeId = campaign.id;
+
+      document.querySelectorAll('.issue-card').forEach(el => {
+        el.classList.toggle('active', el.dataset.id == campaign.id);
+      });
+
+      viewerEmpty.style.display     = 'none';
+      viewerFrameWrap.style.display = 'none';
+      viewerToolbar.style.display   = 'none';
+      viewerLoading.style.display   = 'flex';
+
+      try {
+        const res  = await fetch(`${API_BASE}/newsletter-content?id=${campaign.id}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        const html = sanitiseHtml(data.htmlContent || '');
+        const doc  = frame.contentDocument || frame.contentWindow.document;
+        doc.open(); doc.write(html); doc.close();
+
+        setTimeout(() => {
+          try {
+            const h = doc.body ? doc.body.scrollHeight : 700;
+            frame.style.minHeight = Math.max(h + 40, 700) + 'px';
+          } catch(e) {}
+        }, 200);
+
+        const issueNum = extractIssueNumber(campaign.name || '', campaign.subject || '');
+        viewerTagEl.textContent  = issueNum;
+        viewerDateEl.textContent = formatDate(campaign.sentDate || campaign.scheduledAt);
+        btnOpenTab.href          = `/api/newsletter-content?id=${campaign.id}&format=html`;
+
+        viewerLoading.style.display   = 'none';
+        viewerFrameWrap.style.display = 'block';
+        viewerToolbar.style.display   = 'flex';
+
+      } catch (err) {
+        viewerLoading.style.display = 'none';
+        viewerEmpty.style.display   = 'flex';
+        viewerEmpty.querySelector('.placeholder-title').textContent = 'Failed to load';
+        viewerEmpty.querySelector('.placeholder-sub').textContent   = err.message;
+      }
+    }
+
+    // ─── Bootstrap ──────────────────────────────────────────────
+    async function init() {
+      try {
+        const res  = await fetch(`${API_BASE}/newsletters`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        campaigns  = (data.campaigns || []).filter(c => c.status === 'sent');
+        renderIssueList(campaigns);
+      } catch (err) {
+        issueListEl.innerHTML = '';
+        issueSelectEl.innerHTML = '<option>Could not load updates</option>';
+        errorBannerEl.textContent = `Couldn't load newsletters: ${err.message}`;
+        errorBannerEl.style.display = 'block';
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

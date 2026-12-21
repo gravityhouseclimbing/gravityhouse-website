@@ -1,3 +1,26 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "gravityhouse.vercel.app"
+        }
+      ],
+      "destination": "https://www.gravityhouse.com.au/$1",
+      "permanent": true
+    },
+    {
+      "source": "/jobs",
+      "destination": "/work-with-us#positions",
+      "permanent": true
+    },
+    {
+      "source": "/jobs/climbing-gym-manager",
+      "destination": "/work-with-us#positions",
+      "permanent": false
+    }
+  ]
 }

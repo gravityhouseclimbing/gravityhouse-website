@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141412">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Primary SEO -->
+  <title>Work With Us — Gravity House | Climbing Gym Jobs, Bega Valley NSW</title>
+  <meta name="description" content="Join the founding team at Gravity House, Bega Valley's first indoor climbing gym. Open positions in Kalaru, NSW. Opening March 2027.">
+  <link rel="canonical" href="https://www.gravityhouse.com.au/work-with-us">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Gravity House">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.gravityhouse.com.au/work-with-us">
+  <meta property="og:site_name" content="Gravity House">
+  <meta property="og:title" content="Work With Us — Gravity House">
+  <meta property="og:description" content="Join the founding team at Bega Valley's first indoor climbing gym. Open positions in Kalaru, NSW.">
+  <meta property="og:image" content="https://www.gravityhouse.com.au/hero-1920.jpg">
+  <meta property="og:locale" content="en_AU">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Work With Us — Gravity House">
+  <meta name="twitter:description" content="Join the founding team at Bega Valley's first indoor climbing gym. Open positions in Kalaru, NSW.">
+  <meta name="twitter:image" content="https://www.gravityhouse.com.au/hero-1920.jpg">
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Fonts (same as main site) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─── TOKENS (mirrored from index.html) ─────────────────────── */
+    :root {
+      --bg:       #141412;
+      --surface:  #1e1d1a;
+      --surface2: #2a2925;
+      --chalk:    #f2ede4;
+      --muted:    #9a9080;
+      --accent:   #d96b2a;
+      --green:    #6b8f4e;
+      --border:   rgba(242, 237, 228, 0.08);
+      --border-accent: rgba(217, 107, 42, 0.3);
+
+      --font-display: 'Barlow Condensed', sans-serif;
+      --font-body:    'Outfit', sans-serif;
+
+      --max-w: 1440px;
+      --pad-x: clamp(1.5rem, 4vw, 4rem);
+    }
+
+    /* ─── RESET ─────────────────────────────────────────────────── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--chalk);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    input, textarea, select { font-family: inherit; }
+
+    /* ─── UTILITY ───────────────────────────────────────────────── */
+    .container { max-width: var(--max-w); margin-inline: auto; padding-inline: var(--pad-x); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+    /* ─── NAV ───────────────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0;
+      inset-inline: 0;
+      z-index: 100;
+      height: 72px;
+      background: rgba(20, 20, 18, 0.85);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: var(--pad-x);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 1.2rem; }
+    .nav-icon { display: block; width: 80px; height: 23px; flex-shrink: 0; }
+    .nav-name {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.6rem;
+      letter-spacing: 0.04em;
+      color: var(--chalk);
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 1.8vw, 2.5rem);
+      min-width: 0;
+    }
+    .nav-links li {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--chalk); }
+    .nav-links a.active { color: var(--chalk); }
+    .nav-links a.active::after {
+      content: '';
+      display: block;
+      height: 2px;
+      background: var(--accent);
+      margin-top: 2px;
+    }
+    .btn-subscribe {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 0.55rem 1.4rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    .btn-subscribe:hover { background: #c05a1f; }
+    .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .nav-toggle { display: none; flex-direction: column; gap: 5px; padding: 4px; background: none; border: none; cursor: pointer; }
+    .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--chalk); border-radius: 2px; transition: 0.3s; }
+
+    /* ─── BUTTONS ───────────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent);
+      color: #fff;
+      padding: 1rem 2rem;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: #c05a1f; transform: translateY(-2px); }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid rgba(242,237,228,0.25);
+      color: var(--chalk);
+      padding: 1rem 2rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--chalk); transform: translateY(-2px); }
+
+    /* ─── SECTION COMMON ────────────────────────────────────────── */
+    .section { padding-block: clamp(4rem, 8vw, 7rem); }
+    .section-tag {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      text-transform: uppercase;
+      line-height: 1;
+      color: var(--chalk);
+    }
+    .section-body {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 1.125rem;
+      max-width: 580px;
+      margin-top: 1rem;
+    }
+
+    /* ─── PAGE HERO ─────────────────────────────────────────────── */
+    .page-hero {
+      padding-top: calc(72px + clamp(3.5rem, 8vw, 6rem));
+      padding-bottom: clamp(3rem, 6vw, 5rem);
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 45% 60% at 80% 10%, rgba(107,143,78,0.10) 0%, transparent 60%),
+        radial-gradient(ellipse 45% 60% at 10% 90%, rgba(217,107,42,0.12) 0%, transparent 55%);
+    }
+    .page-hero h1 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      line-height: 0.92;
+      text-transform: uppercase;
+      color: var(--chalk);
+      animation: fade-up 0.7s 0.1s ease both;
+    }
+    .page-hero h1 .accent { color: var(--accent); }
+    .page-hero .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(217,107,42,0.15);
+      border: 1px solid var(--border-accent);
+      color: var(--accent);
+      padding: 0.4rem 1rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      animation: fade-up 0.6s ease both;
+    }
+    .page-hero p {
+      color: var(--muted);
+      font-size: clamp(1.125rem, 1.5vw, 1.25rem);
+      max-width: 560px;
+      margin-top: 1.5rem;
+      line-height: 1.7;
+      animation: fade-up 0.7s 0.2s ease both;
+    }
+    .page-hero p strong { color: var(--chalk); font-weight: 600; }
+    .page-hero .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2.25rem;
+      animation: fade-up 0.7s 0.3s ease both;
+    }
+
+    /* ─── OPEN POSITIONS ────────────────────────────────────────── */
+    .positions { background: var(--surface); }
+    .positions-header { margin-bottom: 3rem; }
+    .positions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .position-card {
+      background: var(--bg);
+      padding: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.3s;
+    }
+    .position-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s;
+    }
+    .position-card:hover { background: var(--surface2); }
+    .position-card:hover::after { transform: scaleX(1); }
+    .position-card h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.9rem;
+      text-transform: uppercase;
+      color: var(--chalk);
+      line-height: 1;
+      margin-bottom: 0.6rem;
+    }
+    .position-card .position-blurb {
+      color: var(--muted);
+      font-size: 1.125rem;
+      line-height: 1.6;
+      max-width: 560px;
+    }
+    .position-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .meta-chip {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green);
+      border: 1px solid rgba(107,143,78,0.3);
+      padding: 0.3rem 0.8rem;
+      border-radius: 100px;
+    }
+    .meta-chip.chip-accent {
+      color: var(--accent);
+      border-color: var(--border-accent);
+    }
+    .position-card .position-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    /* ─── APPLY ─────────────────────────────────────────────────── */
+    .apply {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 80px;
+    }
+    .apply-inner { max-width: 640px; margin-inline: auto; }
+    .apply h2 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      text-transform: uppercase;
+      color: var(--chalk);
+      margin-bottom: 1rem;
+    }
+    .apply-intro {
+      color: var(--muted);
+      font-size: 1.125rem;
+      line-height: 1.7;
+      margin-bottom: 2.25rem;
+    }
+    .apply-intro strong { color: var(--chalk); font-weight: 600; }
+    .apply-intro a { color: var(--accent); font-weight: 600; }
+    .apply-intro a:hover { text-decoration: underline; }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1.25rem;
+    }
+    .form-group label {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--chalk);
+    }
+    .form-group label .optional { color: var(--muted); font-weight: 400; }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      background: var(--bg);
+      border: 1px solid rgba(217, 107, 42, 0.4);
+      border-radius: 4px;
+      color: var(--chalk);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      padding: 0.85rem 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+    .form-group select {
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239a9080' stroke-width='2'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.5rem;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: var(--muted); }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--accent); }
+    .form-group input.field-error,
+    .form-group textarea.field-error { border-color: #e05050; }
+    .form-group textarea { resize: vertical; min-height: 180px; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } }
+
+    .btn-form-submit {
+      display: block;
+      width: 100%;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 1.1rem 2rem;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.1rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-form-submit:hover { background: #c05a1f; }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 2rem;
+      border: 1px solid var(--green);
+      border-radius: 4px;
+      color: var(--green);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 1rem;
+    }
+    .apply-direct {
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    .apply-direct a { color: var(--accent); font-weight: 600; }
+    .apply-direct a:hover { text-decoration: underline; }
+
+    /* ─── FOOTER ────────────────────────────────────────────────── */
+    .footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding-block: 3.5rem 2rem;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+    .footer-logo { display: block; width: 160px; height: auto; margin-bottom: 0.5rem; }
+    .footer-brand .nav-name { font-size: 1.4rem; margin-top: 0.25rem; display: block; }
+    .footer-brand p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-top: 0.75rem;
+      max-width: 280px;
+    }
+    .footer-col h4 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-col a {
+      font-size: 0.9rem;
+      color: var(--chalk);
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+    .footer-col a:hover { opacity: 1; }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .footer-bottom p { font-size: 0.8rem; color: var(--muted); }
+    .footer-socials { display: flex; gap: 1.25rem; }
+    .footer-socials a {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .footer-socials a:hover { color: var(--chalk); }
+
+    /* ─── ANIMATIONS ────────────────────────────────────────────── */
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── RESPONSIVE ────────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 1200px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 72px;
+        inset-inline: 0;
+        background: rgba(20,20,18,0.97);
+        backdrop-filter: blur(6px);
+        padding: 2rem var(--pad-x);
+        gap: 1.5rem;
+        border-bottom: 1px solid var(--border);
+        z-index: 99;
+      }
+    }
+    @media (max-width: 768px) {
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .position-card { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) {
+      .page-hero .hero-ctas { flex-direction: column; }
+      .job-header .job-apply-cta { flex-direction: column; }
+    }
+
+    .nav-subscribe-menu { display: none; }
+    @media (max-width: 499px) {
+      .nav-actions .btn-subscribe { display: none; }
+      .nav-links.open .nav-subscribe-menu { display: block; }
+    }
+  </style>
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+
+<body>
+
+  <!-- ═══ NAV ═══════════════════════════════════════════════════ -->
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-brand" aria-label="Gravity House home">
+          <svg class="nav-icon" width="80" height="23" viewBox="0 0 112 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M70.7168 2.60056C71.9202 1.17695 74.5273 -0.489153 77.1641 0.134739C79.6454 0.704442 81.0545 2.14787 82.252 3.39548C84.5845 5.99361 86.1344 8.73268 87.6768 11.4658C90.6865 16.6632 93.2775 23.3395 96.7217 26.1933C98.6408 27.1894 101.124 27.4389 103.589 27.332C105.76 27.2582 107.532 26.8432 110.215 26.5517C110.512 26.5633 110.797 26.6854 111.007 26.8984C111.217 27.1115 111.336 27.3972 111.336 27.6943C111.336 27.9915 111.217 28.2771 111.007 28.4902C110.797 28.7033 110.512 28.8253 110.215 28.8369C108.555 29.1901 106.041 29.8646 103.812 30.0996C101.099 30.3979 98.1665 30.4116 95.3125 29.1953C88.9465 24.5146 87.3971 18.7531 83.8906 13.6953C81.0409 8.89409 75.9584 2.49736 74.6074 6.06247C70.9185 10.2846 68.1514 15.4659 63.7783 20.2236C59.4475 25.0703 53.0246 28.1525 46.8447 29.2773C42.6009 30.1043 38.4289 30.4986 34.2529 30.7695C25.3103 31.3166 16.4043 30.8516 7.61426 29.7695C5.39936 29.4985 3.16631 29.1692 1.0791 28.8369C0.793147 28.8035 0.518622 28.6786 0.316406 28.4677C0.11426 28.257 1.71543e-05 27.9804 0 27.6943C3.97234e-05 27.4082 0.114202 27.1316 0.316406 26.9209C0.51863 26.71 0.793121 26.5851 1.0791 26.5517C3.39596 26.3811 5.48905 26.2502 7.73047 26.1152C16.492 25.5714 25.2474 25.215 33.8691 24.6865C37.8857 24.428 41.8818 24.059 45.7002 23.3506C57.216 22.0513 62.5546 12.1657 70.7168 2.60056ZM43.1826 2.92575C44.0094 2.71242 44.9384 2.59375 45.8975 2.71872C48.4313 3.0456 49.9738 4.95584 51.0244 6.38181C52.1101 7.88779 52.998 9.35774 54.0488 10.7334C54.5706 11.4214 55.1248 12.0872 55.7256 12.7226C55.8238 12.8258 55.8909 12.9603 55.9043 13.1045C55.9175 13.2483 55.8772 13.3902 55.79 13.5009C55.7025 13.6119 55.5731 13.6845 55.4297 13.7051C55.2864 13.7256 55.1408 13.6916 55.0176 13.6201C54.215 13.149 53.4502 12.6009 52.7324 12.0019C49.8674 9.73237 47.753 5.91761 45.5049 5.74118C45.038 5.67936 44.5027 5.72929 43.9355 5.87302C35.1895 9.21686 26.7782 17.2862 15.6387 17.9697C14.1352 17.9119 12.6798 17.8498 11.1816 17.7842C10.7369 17.7644 10.2905 17.7441 9.8418 17.7236C9.62521 17.7134 9.39487 17.7027 9.17383 17.6924C9.06239 17.6872 8.95058 17.682 8.83887 17.6767C8.78751 17.6741 8.72474 17.6715 8.67188 17.6689C8.66748 17.6686 8.65552 17.6683 8.65234 17.6679H8.64844V16.5117H8.65234C8.65554 16.5114 8.66755 16.511 8.67188 16.5107C8.72476 16.5081 8.78751 16.5055 8.83887 16.5029C8.95059 16.4977 9.06238 16.4925 9.17383 16.4873C9.39488 16.4769 9.6252 16.4662 9.8418 16.456C10.2905 16.4356 10.7369 16.4152 11.1816 16.3955C12.6798 16.3299 14.1352 16.2687 15.6387 16.2109C25.4606 14.8829 32.8689 7.03298 43.1826 2.92575Z" fill="#F2EDE4"/>
+          </svg>
+          <span class="nav-name">GRAVITY HOUSE</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#activities">Activities</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/work-with-us" class="active" aria-current="page">Work With Us</a></li>
+          <li><a href="/partners">Partners</a></li>
+          <li><a href="/newsletter">Newsletter</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li class="nav-subscribe-menu"><a href="/#signup" class="btn-subscribe">Join the Insiders List</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="/#signup" class="btn-subscribe">Join the Insiders List</a>
+          <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══ PAGE HERO ═══════════════════════════════════════════════ -->
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="hero-badge">📋 &nbsp;We're Hiring &nbsp;&bull;&nbsp; Opening Mar 2027</p>
+      <h1 id="page-title">Work <span class="accent">With Us</span></h1>
+      <p>
+        We're building Bega Valley's first indoor climbing gym, and we've been building it
+        <strong>with the valley</strong> for over a year. Now we're putting together the founding team,
+        the people who will set the tone from day one.
+      </p>
+      <div class="hero-ctas">
+        <a href="#positions" class="btn-primary">See Open Positions</a>
+        <a href="#apply" class="btn-ghost">Express Interest</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ OPEN POSITIONS ══════════════════════════════════════════ -->
+  <section class="positions section" id="positions" aria-labelledby="positions-title">
+    <div class="container">
+      <div class="positions-header">
+        <span class="section-tag">Join the Founding Team</span>
+        <h2 class="section-title" id="positions-title">Open Positions</h2>
+        <p class="section-body">
+          One gym, one team, one shot at an opening day done right. Here's who we're looking for.
+        </p>
+      </div>
+
+      <div class="positions-grid" role="list">
+        <article class="position-card" role="listitem">
+          <div>
+            <h3>Route Setter</h3>
+            <p class="position-blurb">
+              The routes are the product. Set fresh, varied boulder problems across 300m²
+              of walls, for everyone from first-timers to seasoned climbers.
+            </p>
+            <div class="position-meta">
+              <span class="meta-chip">📍 Kalaru, NSW</span>
+              <span class="meta-chip">Casual</span>
+              <span class="meta-chip chip-accent">Pay based on experience</span>
+            </div>
+          </div>
+          <div class="position-actions">
+            <a href="jobs/route-setter" class="btn-ghost">View Role</a>
+            <a href="jobs/route-setter#apply" class="btn-primary">Apply</a>
+          </div>
+        </article>
+
+        <article class="position-card" role="listitem">
+          <div>
+            <h3>Floor Staff</h3>
+            <p class="position-blurb">
+              The first face people see. Check-ins, inductions, café service and keeping
+              the floor safe and welcoming. Climbing experience not required.
+            </p>
+            <div class="position-meta">
+              <span class="meta-chip">📍 Kalaru, NSW</span>
+              <span class="meta-chip">Casual</span>
+              <span class="meta-chip chip-accent">Pay based on experience</span>
+            </div>
+          </div>
+          <div class="position-actions">
+            <a href="jobs/floor-staff" class="btn-ghost">View Role</a>
+            <a href="jobs/floor-staff#apply" class="btn-primary">Apply</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ APPLY (GENERAL EXPRESSION OF INTEREST) ══════════════════ -->
+  <section class="apply section" id="apply" aria-labelledby="apply-title">
+    <div class="container apply-inner">
+      <span class="section-tag">Expression of Interest</span>
+      <h2 id="apply-title">To Apply</h2>
+      <p class="apply-intro">
+        Applying for a specific role? Pick it below, or use the Apply button on its page.
+        Don't see your role yet? Tell us who you are anyway, we're building the whole team.
+        No template, no cover letter formula. <strong>Just be direct, genuine and yourself.</strong>
+      </p>
+
+      <form id="apply-form" novalidate>
+        <!-- Web3Forms access key -->
+        <input type="hidden" name="access_key" value="28d59107-4a8e-4eb1-a3f4-ab8ef6d69bbb">
+        <input type="hidden" name="subject" value="New job application — Gravity House website">
+        <input type="hidden" name="from_name" value="Gravity House Website">
+        <!-- Honeypot spam protection -->
+        <input type="checkbox" name="botcheck" style="display:none">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ap-first-name">First Name</label>
+            <input id="ap-first-name" type="text" name="first_name" placeholder="Jane" required autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label for="ap-last-name">Last Name</label>
+            <input id="ap-last-name" type="text" name="last_name" placeholder="Smith" required autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ap-email">Email</label>
+            <input id="ap-email" type="email" name="email" placeholder="your.email@example.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="ap-phone">Phone <span class="optional">(optional)</span></label>
+            <input id="ap-phone" type="tel" name="phone" placeholder="04xx xxx xxx" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="ap-position">Position</label>
+          <select id="ap-position" name="position" required>
+            <option value="Route Setter">Route Setter</option>
+            <option value="Floor Staff">Floor Staff</option>
+            <option value="General expression of interest" selected>General expression of interest</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ap-suburb">Your town or suburb</label>
+          <input id="ap-suburb" type="text" name="suburb" placeholder="e.g. Newtown, Sydney" required autocomplete="address-level2">
+        </div>
+
+        <div class="form-group">
+          <label for="ap-cv">Link to your CV or LinkedIn <span class="optional">(optional)</span></label>
+          <input id="ap-cv" type="url" name="cv_link" placeholder="https://...">
+        </div>
+
+        <div class="form-group">
+          <label for="ap-message">Your Application</label>
+          <textarea id="ap-message" name="message" placeholder="Who you are, your experience, and why this makes sense right now" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-form-submit">Send Application</button>
+      </form>
+
+      <div class="form-success" id="apply-success" role="alert" aria-live="polite">
+        ✓ &nbsp;Application received. We read every one and we'll be in touch.
+      </div>
+
+      <p class="apply-direct">
+        Prefer email? Send your application straight to
+        <a href="mailto:hello@gravityhouse.com.au?subject=Application%20%E2%80%94%20Gravity%20House">hello@gravityhouse.com.au</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img class="footer-logo" src="/logo-round.svg" alt="Gravity House" width="160" height="178" loading="lazy">
+          <p>Bega Valley's first indoor climbing &amp; bouldering gym. Coming to Kalaru, NSW in Mar 2027.</p>
+        </div>
+
+        <!-- Explore -->
+        <nav class="footer-col" aria-label="Explore links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/#activities">Bouldering</a></li>
+            <li><a href="/#activities">Fitness &amp; Training</a></li>
+            <li><a href="/#activities">Activities</a></li>
+            <li><a href="/#activities">Kids Zone</a></li>
+          </ul>
+        </nav>
+
+        <!-- About -->
+        <nav class="footer-col" aria-label="About links">
+          <h4>About</h4>
+          <ul>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/#community">Our Story</a></li>
+            <li><a href="/partners">Partners</a></li>
+            <li><a href="/work-with-us">Work With Us</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Connect -->
+        <nav class="footer-col" aria-label="Connect links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://instagram.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="/newsletter">Newsletter</a></li>
+            <li><a href="/#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gravity House Pty Ltd. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://instagram.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://facebook.com/gravityhouseclimbing" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ SCRIPTS ══════════════════════════════════════════════════ -->
+  <script>
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    // Close nav on link click (mobile)
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Application form — submit to Web3Forms (email lands in the gym inbox)
+    const applyForm    = document.getElementById('apply-form');
+    const applySuccess = document.getElementById('apply-success');
+
+    // Clear field-error state on user input
+    applyForm.querySelectorAll('[required]').forEach(field => {
+      field.addEventListener('input', () => field.classList.remove('field-error'));
+    });
+
+    applyForm.addEventListener('submit', async e => {
+      e.preventDefault();
+
+      // ── Client-side validation ────────────────────────────────────
+      let valid = true;
+      applyForm.querySelectorAll('[required]').forEach(field => {
+        const ok = field.value.trim() !== '';
+        field.classList.toggle('field-error', !ok);
+        if (!ok) valid = false;
+      });
+      if (!valid) {
+        applyForm.querySelector('.field-error')?.focus();
+        return;
+      }
+
+      const btn      = applyForm.querySelector('.btn-form-submit');
+      const original = btn.textContent;
+      btn.textContent = 'Sending…';
+      btn.disabled    = true;
+
+      const formData  = new FormData(applyForm);
+      const firstName = (formData.get('first_name') || '').trim();
+      const lastName  = (formData.get('last_name')  || '').trim();
+      const position  = formData.get('position') || 'General expression of interest';
+      formData.set('name', `${firstName} ${lastName}`.trim());
+      formData.set('subject', `Job application: ${position} — ${firstName} ${lastName}`.trim());
+
+      // Payload for /api/apply → Notion Job Applications database
+      const notionPayload = {
+        first_name: firstName,
+        last_name:  lastName,
+        email:      formData.get('email')    || '',
+        phone:      formData.get('phone')    || '',
+        suburb:     formData.get('suburb')   || '',
+        position:   position,
+        cv_link:    formData.get('cv_link')  || '',
+        message:    formData.get('message')  || '',
+      };
+
+      try {
+        const [res] = await Promise.all([
+
+          // 1. Web3Forms — email notification to inbox
+          fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body:   formData,
+          }),
+
+          // 2. Notion via serverless function (fire & forget)
+          fetch('/api/apply', {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body:    JSON.stringify(notionPayload),
+          }).catch(() => {}), // swallow — don't block the applicant on Notion errors
+
+        ]);
+        const json = await res.json();
+
+        if (json.success) {
+          applyForm.style.display = 'none';
+          applySuccess.style.display = 'block';
+          applySuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          throw new Error(json.message || 'Submission failed');
+        }
+      } catch (err) {
+        console.error('Application form error:', err.message);
+        btn.textContent = original;
+        btn.disabled    = false;
+        alert(err.message || 'Something went wrong. Please try again, or email us directly at hello@gravityhouse.com.au');
+      }
+    });
+  </script>
+
+</body>
+</html>

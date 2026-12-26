@@ -16,11 +16,6 @@
       "source": "/jobs",
       "destination": "/work-with-us#positions",
       "permanent": true
-    },
-    {
-      "source": "/jobs/climbing-gym-manager",
-      "destination": "/work-with-us#positions",
-      "permanent": false
     }
   ]
 }
